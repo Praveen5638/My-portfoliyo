@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praveen Singh | Full Stack Developer</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Praveen<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="name">Praveen Singh</h1>
+                    <h2 class="title"><span class="typing-text"></span><span class="cursor">&nbsp;</span></h2>
+                    <p class="tagline">Translating complex problems into elegant, scalable web applications.</p>
+                    <div class="hero-buttons">
+                        <a href="Praveen_Singh_Resume.pdf" class="btn btn-primary" download><i class="fa-solid fa-file-pdf"></i> Download CV</a>
+                        <a href="#projects" class="btn btn-outline">View Projects</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal right">
+                    <div class="image-wrapper">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="profile-img-container">
+                            <img src="profile.jpeg" alt="Praveen Singh" class="profile-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text reveal">
+                        <p>I am a high-achieving <strong>B.Tech Computer Science student</strong> (82% aggregate), specializing in full-stack development. I bring concepts to life through clean architecture and intuitive user interfaces.</p>
+                        <p>I have hands-on experience integrating toolsets like <strong>Firebase</strong> and modern <strong>AI technologies</strong> to deliver robust, real-world solutions. I am actively seeking an internship where I can contribute to meaningful engineering projects.</p>
+                        <p>Driven by continuous learning, I thrive in collaborative environments and tackle complex challenges head-on.</p>
+                    </div>
+                    <div class="about-stats reveal right">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <h3>B.Tech CSE</h3>
+                            <p>Current Student</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fa-solid fa-star"></i>
+                            <h3>82%</h3>
+                            <p>Academic Score</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <h3>Full-Stack</h3>
+                            <p>Development</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title reveal">Technical Skills</h2>
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-category reveal">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="skill-items">
+                            <span class="skill-badge"><i class="fa-brands fa-python"></i> Python</span>
+                            <span class="skill-badge"><i class="fa-solid fa-c"></i> C++</span>
+                            <span class="skill-badge"><i class="fa-brands fa-js"></i> JavaScript</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Frontend -->
+                    <div class="skill-category reveal" style="transition-delay: 100ms;">
+                        <div class="category-header">
+                            <i class="fa-solid fa-desktop"></i>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skill-items">
+                            <span class="skill-badge"><i class="fa-brands fa-html5"></i> HTML</span>
+                            <span class="skill-badge"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-category reveal" style="transition-delay: 200ms;">
+                        <div class="category-header">
+                            <i class="fa-solid fa-server"></i>
+                            <h3>Backend</h3>
+                        </div>
+                        <div class="skill-items">
+                            <span class="skill-badge"><i class="fa-solid fa-fire"></i> Firebase</span>
+                            <span class="skill-badge"><i class="fa-solid fa-database"></i> Supabase</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category reveal" style="transition-delay: 300ms;">
+                        <div class="category-header">
+                            <i class="fa-solid fa-wrench"></i>
+                            <h3>Tools & Other</h3>
+                        </div>
+                        <div class="skill-items">
+                            <span class="skill-badge"><i class="fa-brands fa-git-alt"></i> Git</span>
+                            <span class="skill-badge"><i class="fa-solid fa-shield-halved"></i> Cyber Security</span>
+                            <span class="skill-badge"><i class="fa-solid fa-pen-nib"></i> Canva</span>
+                            <span class="skill-badge"><i class="fa-solid fa-robot"></i> AI Tools</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title reveal">Featured Projects</h2>
+                <div class="projects-container">
+                    <!-- Project: EcoLens AI -->
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <img src="ecolens_hero.png" alt="EcoLens AI Platform">
+                        </div>
+                        <div class="project-info">
+                            <h3>EcoLens AI</h3>
+                            <p>Intelligent carbon footprint tracker and gamified sustainability platform built with Next.js 16, React 19, and Tailwind CSS v4. Integrates Google Gemini AI for automated OCR utility bill analysis and photo sustainability audits.</p>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i class="fa-solid fa-leaf"></i> <strong>AI Photo Auditor:</strong> Scans photos to audit sustainability via Gemini Vision</li>
+                                    <li><i class="fa-solid fa-file-invoice"></i> <strong>OCR Bill Analyzer:</strong> Extract energy units consumed from uploads automatically</li>
+                                    <li><i class="fa-solid fa-route"></i> <strong>Travel Predictor:</strong> Side-by-side carbon and cost comparison for routes</li>
+                                    <li><i class="fa-solid fa-trophy"></i> <strong>Gamification & XP:</strong> Custom habit challenges, leaderboard rank, and badges</li>
+                                </ul>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/Praveen5638/carbon-footprint-tracker" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 1 -->
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800&auto=format&fit=crop" alt="Prayagraj Rooms Platform">
+                        </div>
+                        <div class="project-info">
+                            <h3>Prayagraj Rooms Platform</h3>
+                            <p>Full-stack accommodation platform designed for students to easily find and book rooms. Bridges the gap between room owners and seekers.</p>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i class="fa-solid fa-check"></i> Advanced room search</li>
+                                    <li><i class="fa-solid fa-check"></i> Direct owner contact</li>
+                                    <li><i class="fa-solid fa-check"></i> Secure booking system</li>
+                                    <li><i class="fa-solid fa-check"></i> Admin dashboard</li>
+                                </ul>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/Praveen5638/Prayagraj-rooms-platform" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://prayagrajrooms.in" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=800&auto=format&fit=crop" alt="FPO Urban Food Platform">
+                        </div>
+                        <div class="project-info">
+                            <h3>FPO Urban Food Platform</h3>
+                            <p>Bulk procurement system for farmers. Empowers Farmer Producer Organizations (FPOs) by streamlining the supply chain and connecting them directly with urban buyers.</p>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i class="fa-solid fa-check"></i> Bulk procurement</li>
+                                    <li><i class="fa-solid fa-check"></i> Supply chain management</li>
+                                    <li><i class="fa-solid fa-check"></i> Farmer dashboard</li>
+                                    <li><i class="fa-solid fa-check"></i> Direct buyer connection</li>
+                                </ul>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/Praveen5638/FPO-urban-food-platform" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://farmre.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <img src="certi.png" alt="CertVerify Platform">
+                        </div>
+                        <div class="project-info">
+                            <h3>CertVerify</h3>
+                            <p>QR-based certificate verification system ensuring authenticity and tamper-proof digital credentials for institutions and organizations.</p>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i class="fa-solid fa-check"></i> QR code generation</li>
+                                    <li><i class="fa-solid fa-check"></i> Instant verification</li>
+                                    <li><i class="fa-solid fa-check"></i> Secure database</li>
+                                    <li><i class="fa-solid fa-check"></i> Tamper-proof records</li>
+                                </ul>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/Praveen5638/cert-verify" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Project 4 -->
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <img src="evaltrust_hero.png" alt="EvalTrust Platform">
+                        </div>
+                        <div class="project-info">
+                            <h3>EvalTrust</h3>
+                            <p>State-of-the-art hackathon evaluation platform built with React, Vite, and Supabase. Ensures absolute transparency, trust, and exceptional UI/UX during judging.</p>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i class="fa-solid fa-shield-halved"></i> <strong>Transparency:</strong> Public gallery & real-time results reveal</li>
+                                    <li><i class="fa-solid fa-users"></i> <strong>Multi-Role Dashboards:</strong> Organizer, Judge, and Participant views</li>
+                                    <li><i class="fa-solid fa-qrcode"></i> <strong>QR Code Verification:</strong> Unique team QR codes for easy evaluation</li>
+                                    <li><i class="fa-solid fa-wand-magic-sparkles"></i> <strong>Premium UI/UX:</strong> Framer Motion animations & 3D backgrounds</li>
+                                </ul>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/Praveen5638/evaltrust-hackathon" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://hacktrust.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Achievements -->
+        <section id="experience" class="exp-ach-section">
+            <div class="container">
+                <div class="dual-column">
+                    <!-- Experience -->
+                    <div class="timeline-column reveal">
+                        <h2 class="section-title left-align">Experience</h2>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"><i class="fa-solid fa-shield-halved"></i></div>
+                                <div class="timeline-content">
+                                    <h3>Cyber Security Intern</h3>
+                                    <p class="company-name" style="color: var(--accent-primary); font-weight: 600; margin-bottom: 0.5rem; font-size: 0.95rem;">Amroha Police Cyber Security Team</p>
+                                    <span class="duration-badge">60 Hrs Program (2026)</span>
+                                    <p>Completed 40+ hours of training and 20+ hours of project work. Gained practical experience in Ethical Hacking, Malware Analysis, Digital Forensics, and Threat Hunting under the mentorship of Prof. Amit Dubey and Dr. Rakshit Tandon.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"><i class="fa-solid fa-lock"></i></div>
+                                <div class="timeline-content">
+                                    <h3>Cryptography Research Project</h3>
+                                    <span class="duration-badge">Academic Project</span>
+                                    <p>Designed and implemented encryption algorithms to securely transmit and store sensitive data, ensuring robust data integrity.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"><i class="fa-solid fa-house-user"></i></div>
+                                <div class="timeline-content">
+                                    <h3>Lead Developer - Prayagraj Rooms</h3>
+                                    <span class="duration-badge">Full-Stack Project</span>
+                                    <p>Developed a comprehensive accommodation platform bridging the gap between room owners and students with advanced search and booking features.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="timeline-column reveal right">
+                        <h2 class="section-title left-align">Achievements</h2>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"><i class="fa-solid fa-city"></i></div>
+                                <div class="timeline-content">
+                                    <h3>Smart City Platform with SOS</h3>
+                                    <span class="duration-badge highlight">Top Project</span>
+                                    <p>Built an innovative smart city platform integrating an emergency SOS system for immediate disaster/incident response.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"><i class="fa-solid fa-trophy"></i></div>
+                                <div class="timeline-content">
+                                    <h3>Competitive Programmer & Hackathon Enthusiast</h3>
+                                    <span class="duration-badge highlight">Active Participant</span>
+                                    <p>Actively compete in hackathons, collaborating under pressure to architect and deploy functional prototypes within tight deadlines.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"><i class="fa-solid fa-seedling"></i></div>
+                                <div class="timeline-content">
+                                    <h3>FPO Urban Food Platform</h3>
+                                    <span class="duration-badge highlight">Innovative Solution</span>
+                                    <p>Engineered a bulk procurement system empowering Farmer Producer Organizations to connect directly with urban markets.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"><i class="fa-solid fa-certificate"></i></div>
+                                <div class="timeline-content">
+                                    <h3>CertVerify System</h3>
+                                    <span class="duration-badge highlight">Security Project</span>
+                                    <p>Created a tamper-proof, QR-based digital certificate verification system to ensure authenticity for educational institutions.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title reveal">Get In Touch</h2>
+                <p class="contact-subtitle reveal">Currently looking for internship opportunities. Let's build something amazing together!</p>
+                
+                <div class="contact-cards reveal">
+                    <a href="mailto:jdsvm.praveen.8757@gmail.com" class="contact-card">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>jdsvm.praveen.8757@gmail.com</p>
+                    </a>
+                    
+                    <a href="https://www.linkedin.com/in/praveen-singh-463231309/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="icon-circle">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>Connect with me</p>
+                    </a>
+                    
+                    <a href="https://github.com/Praveen5638/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="icon-circle">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>Praveen5638</p>
+                    </a>
+
+                    <a href="Praveen_Singh_Resume.pdf" class="contact-card" download>
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-file-arrow-down"></i>
+                        </div>
+                        <h3>Resume</h3>
+                        <p>Download CV (PDF)</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Praveen<span>.</span></div>
+                <p>&copy; 2024 Praveen Singh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
